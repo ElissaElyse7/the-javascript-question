@@ -2,9 +2,10 @@
 
 > A comprehensive reference covering output questions, coding solutions, and core JavaScript concepts with detailed explanations.
 
+
 ---
 
-## Part 1 — Output Questions
+## Part 1 — Output Question
 
 ---
 
